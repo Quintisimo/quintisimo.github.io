@@ -1,7 +1,5 @@
 packages:
   - apps/*
 
-onlyBuiltDependencies:
-  - sharp
-  - esbuild
-  - workerd
+allowBuilds:
+  esbuild: true

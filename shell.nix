@@ -4,7 +4,7 @@
 pkgs.mkShell {
   # nativeBuildInputs is usually what you want -- tools you need to run
   nativeBuildInputs = with pkgs.buildPackages; [
-    nodejs_22
-    pnpm_10
+    nodejs_26
+    pnpm_12
   ];
 }
