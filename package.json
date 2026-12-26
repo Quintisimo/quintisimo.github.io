@@ -17,7 +17,7 @@
     "@unocss/reset": "66.14.0",
     "@unocss/transformer-directives": "66.14.0",
     "animejs": "5.1.0",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "sharp": "0.35.6",
     "unocss": "66.14.0"
   },
